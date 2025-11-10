@@ -1,0 +1,71 @@
+{
+  "id": "ceab171f-c5db-43ae-9361-ba466e433bd4",
+  "version": "2.0",
+  "name": "Login sem sucesso",
+  "url": "http://localhost:8081",
+  "tests": [{
+    "id": "f2324ad4-bf48-4b7c-808b-a38e5e3436f4",
+    "name": "Login sem sucesso",
+    "commands": [{
+      "id": "0c623a3b-8720-47ef-8230-3a19d06f57cf",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3a002773-4bcb-47d8-93d6-f029c5882301",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "983x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0a8b341b-d0cf-4adf-ad22-a9a3c2f2906a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "21e4ca11-84bf-4fce-8854-117a61202917",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='123456']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": "123456"
+    }, {
+      "id": "3ee89913-cc3d-4dec-a6fb-3060f5651dcf",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='123456']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }]
+  }],
+  "suites": [{
+    "id": "ac12bdf0-4a70-4195-a88e-b0c7721ac780",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["f2324ad4-bf48-4b7c-808b-a38e5e3436f4"]
+  }],
+  "urls": ["http://localhost:8081/"],
+  "plugins": []
+}

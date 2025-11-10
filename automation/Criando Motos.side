@@ -1,0 +1,314 @@
+{
+  "id": "a92cc10d-f0bb-4ad0-afbd-4b7cb2278431",
+  "version": "2.0",
+  "name": "Criando Usuários",
+  "url": "http://localhost:8081",
+  "tests": [{
+    "id": "f90bb771-f609-4aa9-9dc7-22ea631df42e",
+    "name": "Untitled",
+    "commands": [{
+      "id": "043ed3c3-f80e-445c-8cac-45026c30b22b",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d8781431-0ac7-4ad6-ad69-c4a0931f1cdd",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "946x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "27a236e7-f484-4ac0-8596-f18311df17b3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "690b132c-52d4-4396-b7e6-0c711024f104",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='C']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d037fb78-7286-4cc7-95c3-0daac2ad1bed",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='C@du1328']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": "C@du1328"
+    }, {
+      "id": "6373bc59-d161-49ce-8b96-aeb4e86b5225",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='C@du1328']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "8b8290e8-dfc8-47b9-99d6-05f9fcf148fe",
+      "comment": "",
+      "command": "click",
+      "target": "css=.r-bottom-1jd5jdk > .css-view-g5y9jx",
+      "targets": [
+        ["css=.r-bottom-1jd5jdk > .css-view-g5y9jx", "css:finder"],
+        ["xpath=(//button[@type='button'])[5]", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[2]/div[2]/div/div/div[4]/button", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div[4]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'󰐕')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "4ae2892a-76b1-40b7-bc6f-03865aeeee3c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[3]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "319f08e5-3964-4d2c-b527-d2704f30575a",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(3) > .css-view-g5y9jx > .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='ABC5A31']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[3]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "ABC5A31"
+    }, {
+      "id": "61679644-60a3-4620-af8f-3d6553fe46f9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(5) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1)",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(5) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[5]/div[2]/div", "xpath:idRelative"],
+        ["xpath=//div[5]/div[2]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3cac7ba2-612a-4fba-845a-37195e0218dd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(6) .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(6) .css-view-g5y9jx:nth-child(2) > .css-text-146c3p1", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[6]/div[2]/div[2]/div[2]", "xpath:idRelative"],
+        ["xpath=//div[6]/div[2]/div[2]/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "98882ab2-b401-409d-be20-7dd359920968",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(1) > .r-WebkitOverflowScrolling-150rngu:nth-child(1)",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(1) > .r-WebkitOverflowScrolling-150rngu:nth-child(1)", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div[2]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5dae40d-f86a-41b0-badb-9904af5570e4",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(9) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(9) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='67']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[9]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[9]/div[2]/input", "xpath:position"]
+      ],
+      "value": "67"
+    }, {
+      "id": "b1e6e37c-bc7a-4a96-85e0-5951f5c934cd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(12) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(12) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=(//input[@value=''])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[12]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[12]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "edd9e59d-fb2c-4ec2-b6d3-cbb302da2d81",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(12) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(12) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='15/12/2026']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[12]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[12]/div[2]/input", "xpath:position"]
+      ],
+      "value": "15/12/2026"
+    }, {
+      "id": "2343bde9-7fc1-4905-8cdd-468520d9d366",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(13) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(13) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=(//input[@value=''])[2]", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[13]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[13]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "613c92d2-ca49-4f46-ae9f-b830af68afc6",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(13) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(13) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='São Paulo ']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[13]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[13]/div[2]/input", "xpath:position"]
+      ],
+      "value": "São Paulo "
+    }, {
+      "id": "d54c484b-8bb9-4913-b2bb-9cc356afdab3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(14) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(14) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[14]/div[2]/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c3278735-67ab-4fae-8a09-0aae8a6b05ad",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(14) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(14) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[14]/div[2]/textarea", "xpath:idRelative"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "Teste"
+    }, {
+      "id": "fac167a0-d72a-4c11-99d5-bd1689cbc2a6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[15]/div[2]/button/div", "xpath:idRelative"],
+        ["xpath=//div[15]/div[2]/button/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "97f17970-68de-4cf1-9d8f-4233c4fd1fb4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[15]/div[2]/button/div", "xpath:idRelative"],
+        ["xpath=//div[15]/div[2]/button/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1a89d6f6-8337-45e9-8a69-2de24f15f0c0",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.css-view-g5y9jx:nth-child(16) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(16) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[16]/div[2]/button/div", "xpath:idRelative"],
+        ["xpath=//div[16]/div[2]/button/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "daa371f2-624a-482a-bb23-da9668905090",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4668b0d6-e2d5-48f9-88cf-b1fdf799ed29",
+      "comment": "",
+      "command": "type",
+      "target": "css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(4) .css-textinput-11aywtz", "css:finder"],
+        ["xpath=//input[@value='branco']", "xpath:attributes"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[4]/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/div[2]/input", "xpath:position"]
+      ],
+      "value": "branco"
+    }, {
+      "id": "0bdcd2a8-e06b-4db7-979a-a94940a4e392",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[15]/div[2]/button/div", "xpath:idRelative"],
+        ["xpath=//div[15]/div[2]/button/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "89022381-8f0c-42c4-b449-64ff981e3146",
+      "comment": "",
+      "command": "click",
+      "target": "css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx",
+      "targets": [
+        ["css=.css-view-g5y9jx:nth-child(15) > .css-view-g5y9jx:nth-child(2) > .css-view-g5y9jx > .css-view-g5y9jx", "css:finder"],
+        ["xpath=//div[@id='root']/div/div/div/div/div[3]/div[2]/div/div/div/div[15]/div[2]/button/div", "xpath:idRelative"],
+        ["xpath=//div[15]/div[2]/button/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "e93b7776-8a8d-4380-a45e-d61c739ff9d6",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["f90bb771-f609-4aa9-9dc7-22ea631df42e"]
+  }],
+  "urls": ["http://localhost:8081/"],
+  "plugins": []
+}
